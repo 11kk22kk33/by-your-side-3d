@@ -178,7 +178,7 @@ internal fun SpeechPanel(d:Desk,tint:Color,voice:Voice,listen:()->Unit) {
                 if(Readout.busy)Readout.hush() else Readout.say(d.f.pack.arrival,true)
             }
         }
-        Label("优先使用本机中文声音。随包语音可读常用回应，到期时会提示你查看待办。",14,quiet,false,3)
+        Label("柴犬清亮，大肥鱼轻柔。动态回复用本机其他中文音色朗读。无法朗读时，播放角色短句并显示文字。",14,quiet,false,3)
     }
     if(Home.hasNote || d.until!=0L)Label(Home.caption(),17,milk,true,4)
     Label("可以这样说",18,milk,true)

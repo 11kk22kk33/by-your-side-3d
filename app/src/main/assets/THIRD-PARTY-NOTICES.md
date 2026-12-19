@@ -10,7 +10,7 @@ DeepSeek-Maid 1.0，原设计 © ZipZipPipe。模型由 KayaThyia 等制作，�
 
 ## 中文语音
 
-随包短句由本机 Microsoft Huihui Desktop 合成，用于个人原型试听。未包含语音引擎或声音模型。两位搭子在随包语音模式下使用同一基础音色，语速、音高和台词有所区别。请在公开发布前另行核实相关素材和合成语音使用条件。
+柴犬的短句采用 zf_xiaoni，大肥鱼采用 zf_xiaoyi。使用 [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) 和 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models) 的 kokoro-int8-multi-lang-v1_0 离线生成，已归一化并转为 Ogg Vorbis。模型许可为 Apache-2.0，见 assets/Apache-2.0.txt。应用不包含 Kokoro 模型或合成引擎。识别自检样本沿用 Microsoft Huihui Desktop 合成的测试音频。
 
 ## 中文本地识别
 

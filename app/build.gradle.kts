@@ -14,8 +14,8 @@ android {
         applicationId = "com.example.deskpet.cel"
         minSdk = 35
         targetSdk = 35
-        versionCode = 12
-        versionName = "3.9"
+        versionCode = 13
+        versionName = "3.9.1"
         buildConfigField("boolean", "LLM_ENABLED", "false")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters.add("arm64-v8a") }

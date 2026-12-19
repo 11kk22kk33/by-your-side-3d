@@ -65,7 +65,7 @@ object Room {
     internal fun resetSpeech(){spokenStatus=""}
     internal fun speakStatus(){
         val s=status
-        if(s.isBlank() || s==spokenStatus || Home.hasNote || Home.desk.care!=null || Home.desk.until!=0L || Home.thinking)return
+        if(Readout.busy || s.isBlank() || s==spokenStatus || Home.hasNote || Home.desk.care!=null || Home.desk.until!=0L || Home.thinking)return
         spokenStatus=s
         Readout.say(s)
     }
