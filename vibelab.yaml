@@ -23,7 +23,7 @@ version:
   review_notes: "公开提交使用纯离线调试版 APK（LLM_ENABLED=false），不含在线 AI 传输层与任何密钥；源码另含个人 AI 体验变体，默认不启用。手部追踪仅输出动作判断结果，录音不落盘，合影卡仅保存在设备且可清空。"
 
 build:
-  repo_url: ""
+  repo_url: "https://github.com/11kk22kk33/by-your-side-3d"
   repo_visibility: "public"
   tech_stack: "android_spatial"
   ai_tool: "Codex CLI"
