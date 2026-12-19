@@ -1,0 +1,18 @@
+beforeSettings { settings ->
+    settings.pluginManagement {
+        repositories {
+            maven { url = 'https://maven.aliyun.com/repository/gradle-plugin' }
+            maven { url = 'https://maven.aliyun.com/repository/google' }
+            maven { url = 'https://maven.aliyun.com/repository/public' }
+        }
+    }
+    settings.dependencyResolutionManagement {
+        repositories { maven { url = new File(settings.rootDir, "../local").toURI(); } ; mavenCentral { content { includeModule("org.jetbrains.kotlin","kotlin-compose-compiler-plugin-embeddable");includeGroup("junit");includeGroup("org.hamcrest") } } }
+        repositories {
+            maven { url = 'https://maven.aliyun.com/repository/google' }
+            maven { url = 'https://maven.aliyun.com/repository/public' }
+        }
+    }
+}
+
+

@@ -1,0 +1,10 @@
+{
+  "llm": {
+    "enabled": false,
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "api_key": "",
+    "temperature": 0.7,
+    "max_tokens": 120
+  }
+}
